@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://contos-itinerantes-a-solta.miyao-andrade.org/sitemap.xml
